@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio About Page</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+width:250px;
+height:100vh;
+background:#171717;
+padding:50px 30px;
+position:fixed;
+left:0;
+top:0;
+border-right:1px solid #333;
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+margin-bottom:90px;
+position:relative;
+}
+
+.logo span{
+color:#ff214f;
+}
+
+.logo:before{
+content:"";
+width:20px;
+height:20px;
+border-top:5px solid #ff214f;
+border-left:5px solid #ff214f;
+position:absolute;
+left:-18px;
+top:-8px;
+}
+
+.logo:after{
+content:"";
+width:20px;
+height:20px;
+border-bottom:5px solid #ff214f;
+border-right:5px solid #ff214f;
+position:absolute;
+right:-30px;
+bottom:-8px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar ul li{
+padding:18px 0;
+border-bottom:1px solid #333;
+}
+
+.sidebar ul li a{
+text-decoration:none;
+color:white;
+font-size:25px;
+transition:.3s;
+}
+
+.sidebar ul li a:hover,
+.active{
+color:#ff214f;
+padding-left:8px;
+}
+
+/* Main */
+.main{
+margin-left:300px;
+padding:60px;
+width:100%;
+}
+
+.heading h1{
+font-size:45px;
+margin-bottom:10px;
+}
+        /* heading styling of about us */
+
+            .about-title{
+font-size:45px;
+display:inline-block;
+cursor:pointer;
+transition:0.4s ease;
+position:relative;
+}
+
+/* Hover */
+.about-title:hover{
+color:yellow;
+transform:scale(1.08);
+text-shadow:0 0 15px rgb(150, 14, 162);
+}
+
+/* Focus */
+.about-title:focus{
+outline:none;
+color:#ff214f;
+transform:scale(1.08);
+text-shadow:0 0 18px #ff214f;
+}
+
+
+
+.about-title:hover::after,
+.about-title:focus::after{
+width:100%;
+}
+
+
+
+
+
+
+
+
+.line{
+width:100px;
+height: 6px;
+background:#ff214f;
+margin-bottom:4px;
+}
+
+.line1{
+width:55px;
+height:6px;
+background:#ff214f;
+margin-bottom:60px;
+}
+
+.intro{
+font-size:38px;
+font-weight:bold;
+margin-bottom:60px;
+line-height:1.5;
+}
+
+.intro span{
+color:#ff214f;
+}
+
+.about-box{
+display:flex;
+justify-content:space-between;
+gap:50px;
+}
+
+.left{
+width:55%;
+}
+
+.info{
+padding:18px 0;
+border-bottom:1px solid #333;
+font-size:24px;
+}
+
+.contact-btn{
+display:inline-block;
+margin-top:50px;
+padding:18px 45px;
+background:#ff214f;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-size:24px;
+font-weight:bold;
+transition:.3s;
+}
+
+.contact-btn:hover{
+background:#ff4b70;
+transform:scale(1.05);
+}
+
+/* Skills */
+.right{
+width:40%;
+}
+
+.skill{
+margin-bottom:30px;
+}
+
+.skill h3{
+margin-bottom:10px;
+font-size:24px;
+}
+
+.bar{
+width:100%;
+height:10px;
+background:#333;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+background:#ff214f;
+border-radius:20px;
+animation:load 2s ease;
+}
+
+@keyframes load{
+from{
+width:0;
+}
+}
+
+.html{width:85%;}
+.js{width:80%;}
+.java{width:83%;}
+.bootstrap{width:78%;}
+.angular{width:72%;}
+.node{width:79%;}
+.react{width:82%;}
+.mongo{width:78%;}
+
+/* Responsive */
+@media(max-width:900px){
+
+body{
+display:block;
+}
+
+.sidebar{
+position:relative;
+width:100%;
+height:auto;
+}
+
+.main{
+margin-left:0;
+padding:30px;
+}
+
+.about-box{
+flex-direction:column;
+}
+
+.left,.right{
+width:100%;
+}
+
+.heading h1{
+font-size:42px;
+}
+
+.intro{
+font-size:28px;
+}
+
+.info{
+font-size:20px;
+}
+
+}
+                    /* education under point */
+
+                    .timeline-box{
+background:#1b1b1b;
+border:1px solid #333;
+border-radius:18px;
+padding:45px 50px;
+max-width:1000px;
+box-shadow:0 0 18px rgba(255,255,255,.04);
+}
+
+.timeline{
+position:relative;
+padding-left:50px;
+}
+
+.timeline:before{
+content:"";
+position:absolute;
+left:12px;
+top:0;
+width:2px;
+height:100%;
+background:#ff214f;
+}
+
+.timeline-item{
+position:relative;
+margin-bottom:60px;
+}
+
+.timeline-item:before{
+content:"";
+position:absolute;
+left:-39px;
+top:8px;
+width:16px;
+height:16px;
+background:#ff214f;
+border-radius:50%;
+}
+
+.year{
+font-size:20px;
+margin-bottom:15px;
+}
+
+.year i{
+margin-right:10px;
+}
+
+.timeline-item h2{
+font-size:25px;
+margin-bottom:18px;
+}
+
+.timeline-item p{
+font-size:18px;
+color:#ddd;
+line-height:1.5;
+}
+
+
+        /* add a styling of `education section */
+
+        .education-title{
+font-size:30px;
+display:inline-block;
+cursor:pointer;
+transition:0.4s ease;
+position:relative;
+}
+
+/* Hover Effect */
+.education-title:hover{
+color:#ff214f;
+transform:scale(1.08);
+text-shadow:0 0 15px #ff214f;
+}
+
+/* Focus Effect */
+.education-title:focus{
+outline:none;
+color:#ff214f;
+transform:scale(1.08);
+text-shadow:0 0 18px #ff214f;
+}
+
+/* Animated Underline */
+.education-title::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-10px;
+width:0;
+height:4px;
+background:#ff214f;
+transition:0.4s;
+}
+
+.education-title:hover::after,
+.education-title:focus::after{
+width:100%;
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+            <div class="logo">Bi<span>b</span>hishan</div>
+            <ul>
+                <li><a href="/index.html">🏠 Home</a></li>
+                <li><a href="./about.html">👤 About</a></li>
+                <li><a href="./project.html">💼 Project</a></li>
+                <li><a href="./contact.html">💬 Contact</a></li>
+            </ul>
+        </div>
+
+<div class="main">
+
+<div class="heading">
+<h1 class="about-title" tabindex="0">About Me</h1>
+<div class="line"></div>
+<div class="line1"></div>
+</div>
+
+<div class="intro">
+I'm Bibhishan Deshmukh and 
+<span>Full Stack Java Developer</span>
+</div>
+
+<div class="about-box">
+
+<div class="left">
+
+<div class="info"><b>Birthday :</b> 2 June 2006</div>
+<div class="info"><b>Age :</b> 20</div>
+<div class="info"><b>Website :</b> portfolio.netlify.app</div>
+<div class="info"><b>Email :</b> deshmukhbibhishan4@gmail.com</div>
+<div class="info"><b>Degree :</b> Diploma Completed [Degree Ongoing]</div>
+<div class="info"><b>Mobile :</b> +91 9359617657</div>
+<div class="info"><b>City :</b> Ahilyanagar</div>
+<div class="info"><b>Freelance :</b> Available</div>
+
+<a href="./contact.html" class="contact-btn">Contact Me</a>
+
+</div>
+
+<div class="right">
+
+<div class="skill">
+<h3>HTML CSS</h3>
+<div class="bar"><div class="fill html"></div></div>
+</div>
+
+<div class="skill">
+<h3>JavaScript</h3>
+<div class="bar"><div class="fill js"></div></div>
+</div>
+
+<div class="skill">
+<h3>Java Spring Boot</h3>
+<div class="bar"><div class="fill java"></div></div>
+</div>
+
+<div class="skill">
+<h3>Bootstrap</h3>
+<div class="bar"><div class="fill bootstrap"></div></div>
+</div>
+
+<div class="skill">
+<h3>Angular</h3>
+<div class="bar"><div class="fill angular"></div></div>
+</div>
+
+<div class="skill">
+<h3>NodeJS</h3>
+<div class="bar"><div class="fill node"></div></div>
+</div>
+
+<div class="skill">
+<h3>ReactJS</h3>
+<div class="bar"><div class="fill react"></div></div>
+</div>
+
+<div class="skill">
+<h3>MongoDB</h3>
+<div class="bar"><div class="fill mongo"></div></div>
+</div>
+
+</div>
+
+</div>
+
+                             <!-- education section -->
+
+               
+        <br><br><br>
+<h1 class="education-title" tabindex="0">Education</h1>
+
+<br><br><br><br><br>
+
+<div class="timeline-box">
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="year">
+<i class="fa fa-calendar"></i>2026
+</div>
+
+<h2>Full Stack Java Developer</h2>
+
+<p>
+SPARK IT Software Training Institute Pune.
+</p>
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="year">
+<i class="fa fa-calendar"></i>
+2025 (To Ongoing) : 7.31% CGPA (Degree Third Semester)
+</div>
+ 
+<h2>Bachelor Of Technology In Computer Engineering</h2>
+
+<p>
+Dbatu University, Raigad
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="year">
+<i class="fa fa-calendar"></i>
+2022 - 2025 : 79.75%
+</div>
+
+<h2>Diploma In Information Technology (IT) Engineering</h2>
+
+<p>
+Maharashtra State Board of Technical Education (MSBTE)
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="year">
+<i class="fa fa-calendar"></i>
+2021 - 2022 : 92.40%
+</div>
+
+
+
+<h2>SSC</h2>
+
+<p>
+Maharashtra State Board Of Secondary & Higher Secondary Education
+</p>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+           
+
+
+
+</body>
+</html>

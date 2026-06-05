@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio About Page</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+width:250px;
+height:100vh;
+background:#171717;
+padding:50px 30px;
+position:fixed;
+left:0;
+top:0;
+border-right:1px solid #333;
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+margin-bottom:90px;
+position:relative;
+}
+
+.logo span{
+color:#ff214f;
+}
+
+.logo:before{
+content:"";
+width:20px;
+height:20px;
+border-top:5px solid #ff214f;
+border-left:5px solid #ff214f;
+position:absolute;
+left:-18px;
+top:-8px;
+}
+
+.logo:after{
+content:"";
+width:20px;
+height:20px;
+border-bottom:5px solid #ff214f;
+border-right:5px solid #ff214f;
+position:absolute;
+right:-30px;
+bottom:-8px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar ul li{
+padding:18px 0;
+border-bottom:1px solid #333;
+}
+
+.sidebar ul li a{
+text-decoration:none;
+color:white;
+font-size:25px;
+transition:.3s;
+}
+
+.sidebar ul li a:hover,
+.active{
+color:#ff214f;
+padding-left:8px;
+}
+
+/* Main */
+.main{
+margin-left:300px;
+padding:60px;
+width:100%;
+}
+
+.heading h1{
+font-size:45px;
+margin-bottom:10px;
+}
+        /* heading styling of about us */
+
+            .about-title{
+font-size:35px;
+display:inline-block;
+cursor:pointer;
+transition:0.4s ease;
+position:relative;
+}
+
+/* Hover */
+.about-title:hover{
+color:yellow;
+transform:scale(1.08);
+text-shadow:0 0 15px rgb(150, 14, 162);
+}
+
+/* Focus */
+.about-title:focus{
+outline:none;
+color:#ff214f;
+transform:scale(1.08);
+text-shadow:0 0 18px #ff214f;
+}
+
+
+
+.about-title:hover::after,
+.about-title:focus::after{
+width:100%;
+}
+
+
+
+
+
+
+
+
+.line{
+width:100px;
+height: 6px;
+background:#ff214f;
+margin-bottom:4px;
+}
+
+.line1{
+width:55px;
+height:6px;
+background:#ff214f;
+margin-bottom:60px;
+}
+
+
+
+
+    /* How any question  under coding*/
+
+
+
+.heading{
+text-align:center;
+margin-top:100px;
+}
+
+.heading h2{
+color:#ff1744;
+font-size:45px;
+margin-bottom:25px;
+}
+
+.heading h4{
+font-size:25px;
+}
+
+
+
+
+
+
+
+            
+
+
+            /* Contact Boxes */
+.contact-box{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+margin-top:120px;
+text-align:center;
+}
+
+.box{
+width:23%;
+min-width:220px;
+}
+
+.box i{
+font-size:32px;
+color:#ff1744;
+margin-bottom:20px;
+}
+
+.box h3{
+font-size:28px;
+margin-bottom:12px;
+}
+
+.box p{
+font-size:20px;
+}
+
+/* Right Buttons */
+.theme-buttons{
+position:fixed;
+right:25px;
+top:90px;
+display:flex;
+flex-direction:column;
+gap:25px;
+}
+
+.theme-buttons div{
+width:60px;
+height:60px;
+border-radius:50%;
+border:1px solid #444;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+background:#1a1a1a;
+cursor:pointer;
+}
+
+/* Responsive */
+@media(max-width:1100px){
+
+.contact-box{
+gap:50px;
+justify-content:center;
+}
+
+.box{
+width:45%;
+}
+}
+
+@media(max-width:768px){
+
+.sidebar{
+position:relative;
+width:100%;
+height:auto;
+}
+
+body{
+flex-direction:column;
+}
+
+.main{
+margin-left:0;
+padding:40px;
+}
+
+.box{
+width:100%;
+}
+
+.section-title{
+font-size:45px;
+}
+
+.heading h2{
+font-size:35px;
+}
+
+.heading h4{
+font-size:22px;
+}
+}
+
+
+
+
+                                            /* contact form styling */
+.form-box h2{
+font-size:40px;
+text-align:center;
+
+}     
+
+.form-box{
+    background-image: url(./portimage/handshaking.png );
+      background-size: cover;
+    background-position: center; 
+    box-shadow: 0 4px 10px blue; 
+   
+
+padding:40px;
+width:50%;
+margin-top:100px;
+margin-left: 300px;
+
+}
+
+.input-group{
+margin-bottom:30px;
+align-items: center;
+justify-content: center;
+margin-left: 100px;
+}
+   .input-group input{
+width:100%;
+padding:10px;
+border:none;
+border-radius:5px;
+padding: 15px 15px;
+
+   }
+
+
+
+   .input-group input:focus{
+outline:none;
+border:2px solid #ff214f;   
+
+   }
+   
+   .input-group textarea{
+width:100%;
+padding:10px;
+border:none;
+border-radius:5px;
+
+   }
+
+   button{
+    margin-left: 300px;
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+   }
+
+   button:hover{
+    background-color:red;
+   }
+
+
+
+   ::placeholder {
+    font-weight: bold;
+    color: #555; /* optional for visibility */
+}
+    
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+            <div class="logo">Bi<span>b</span>hishan</div>
+            <ul>
+                <li><a href="index.html">🏠 Home</a></li>
+                <li><a href="./about.html">👤 About</a></li>
+                <li><a href="./project.html">💼 Project</a></li>
+                <li><a href="./contact.html">💬 Contact</a></li>
+            </ul>
+        </div>
+
+<div class="main">
+
+<div class="heading5">
+<h1 class="about-title" tabindex="0">Contact me</h1>
+<div class="line"></div>
+<div class="line1"></div>
+
+            <!-- main part -->
+
+
+<div class="heading">
+<h2>Have You Any Questions ?</h2>
+<h4>I'M AT YOUR SERVICES</h4>
+</div> 
+
+<div class="contact-box">
+
+<div class="box">
+<i class="fa fa-phone"></i>
+<h3>Call Us On</h3>
+<p>+91 9359617657</p>
+</div>
+
+<div class="box">
+<i class="fa fa-location-dot"></i>
+<h3>Home</h3>
+<p>Ahilyanagar</p>
+</div> 
+
+
+<div class="box">
+<i class="fa fa-envelope"></i>
+<h3>Email</h3>
+<p>deshmukhbibhishan4@gmail.com</p>
+</div>
+
+<div class="box">
+<i class="fa fa-globe"></i>
+<h3>Website</h3>
+<p>portfoliobibhishan.netlify.app</p>
+</div>
+
+</div>
+
+</div>
+
+
+
+
+                <!-- contact form  -->
+
+
+
+<div class="form-box">
+    <h2>Contact Us</h2>
+
+    <form id="form">
+        
+        <div class="input-group">
+            <input type="text" placeholder="Enter Your Full Name" required>
+            
+        </div>
+
+        <div class="input-group">
+            <input type="email" placeholder="Enter Your Email" required>
+           
+        </div>
+
+        <div class="input-group">
+            <textarea rows="5" placeholder="Enter Your Address" required></textarea>
+         
+        </div>
+
+        <button type="submit">Submit</button>
+
+       
+    </form>
+</div>
+
+
+   
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+

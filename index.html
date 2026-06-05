@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0c0c10;
+            color: white;
+        }
+
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* sidebar */
+
+        .sidebar {
+            width: 270px;
+            background: #1b1b22;
+            padding: 40px 30px;
+        }
+        
+        .logo{
+font-size:42px;
+font-weight:bold;
+margin-bottom:90px;
+position:relative;
+}
+
+.logo span{
+color:#ff214f;
+}
+
+.logo:before{
+content:"";
+width:20px;
+height:20px;
+border-top:5px solid #ff214f;
+border-left:5px solid #ff214f;
+position:absolute;
+left:-18px;
+top:-8px;
+}
+
+.logo:after{
+content:"";
+width:20px;
+height:20px;
+border-bottom:5px solid #ff214f;
+border-right:5px solid #ff214f;
+position:absolute;
+right:-20px;
+bottom:-8px;
+}
+
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar ul li {
+            padding: 18px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        .sidebar ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+       .sidebar ul li a:hover,
+.active{
+color:#ff214f;
+padding-left:8px;
+}
+
+        /* main */
+
+            /* my portfolio section */
+
+          .portfolio-title{
+                 font-size:50px;
+                 color:#fff;
+                 position:absolute;
+                 top:30px;          /* distance from top */
+                 left:50%;          /* move to center */
+                 transform:translateX(-50%); /* perfect centering */
+
+                 text-shadow:
+                        0 0 5px #00f7ff,
+                        0 0 10px #00f7ff,
+                        0 0 20px #00f7ff,
+                        0 0 40px #0099ff;
+                }
+
+
+                /* Hover and Focus Effect */
+.portfolio-title:hover,
+.portfolio-title:focus{
+    color:#00f7ff;
+    letter-spacing:3px;
+    transform:translateX(-50%) scale(1.08);
+
+    text-shadow:
+        0 0 10px #fff,
+        0 0 20px #00f7ff,
+        0 0 40px #00f7ff,
+        0 0 60px #0099ff;
+}
+
+                
+
+            
+            
+
+        .main {
+            flex: 1;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 80px;
+        }
+
+        .content h2 {
+            font-size: 45px;
+            margin-bottom: 30px;
+
+        }
+
+        .content h2 span {
+            color: #ff204e;
+            font-style: italic;
+        }
+
+        .content h1 {
+            font-size: 55px;
+            margin-bottom: 30px;
+        }
+
+        .red {
+            color: #ff204e;
+        }
+
+        .content p {
+            font-size: 28px;
+            max-width: 700px;
+            line-height: 1.6;
+            margin-bottom: 50px;
+
+        }
+
+        /* download button style */
+        .btn {
+            background: #ff204e;
+            color: white;
+            padding: 12px 35px;
+            border: none;
+            border-radius: 40px;
+            font-size: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* image section */
+        .photo-box {
+            position: relative;
+        }
+
+        .photo-box img {
+            width: 420px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        /* corner 1 */
+        .corner1 {
+            position: absolute;
+            top: -40px;
+            left: -40px;
+            width: 80px;
+            height: 80px;
+            border-top: 10px solid #ff204e;
+            border-left: 10px solid #ff204e;
+        }
+
+        /* corner2 */
+
+        .corner2 {
+            position: absolute;
+            right: -40px;
+            bottom: -40px;
+            width: 80px;
+            height: 80px;
+            border-right: 10px solid #ff204e;
+            border-bottom: 10px solid #ff204e;
+        }
+
+        /* footer  */
+
+        footer {
+            background: #111;
+            padding: 30px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+
+        @media(max-width:900px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar{ 
+                width:100%;
+             }
+
+             .main{
+                 flex-direction:column;
+                 text-align:center;
+                 gap:50px;
+                 padding:40px; 
+                }
+            }
+
+
+                       
+
+                        
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo">Bi<span>b</span>hishan</div>
+            <ul>
+                <li><a href="./index.html">🏠 Home</a></li>
+                <li><a href="about.html">👤 About</a></li>
+                <li><a href="./project.html">💼 Project</a></li>
+                <li><a href="./contact.html">💬 Contact</a></li>
+            </ul>
+        </div>
+
+
+        <div class="main">
+            <div class="content">
+                 <h1 class="portfolio-title">My Portfolio</h1>
+                <h2>Hello, my name is <span>Bibhishan Deshmukh</span></h2>
+                <h1>I'm a <span class="red" id="typing"></span></h1>
+                <p> I'm a Full Stack Java Developer. Expertise is to create and design websites, Java applications and
+                    many more. </p>
+                <a href="./JOB RESUME bibhishan.pdf" target="_blank">
+                    <button class="btn">View CV</button>
+                </a>
+            </div>
+
+
+            <!-- photo box -->
+
+            <div class="photo-box">
+                <div class="corner1"></div>
+                <img src="./myphoto.jpeg">
+                <div class="corner2"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+
+    <footer>
+        © 2026 My Portfolio
+    </footer>
+
+    <script>
+        /* typing effect */
+        const text = "Full Stack Java Developer";
+        let i = 0;
+        function type() {
+            if (i < text.length) {
+                document.getElementById('typing').innerHTML += text.charAt(i);
+                i++;
+                setTimeout(type, 150);
+            }
+        }
+        type();
+        function sendMsg(e) {
+            e.preventDefault();
+            document.getElementById('msg').innerHTML = 'Message Sent Successfully';
+        }
+    </script>
+</body>
+
+</html>
